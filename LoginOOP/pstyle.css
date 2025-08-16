@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap');
+
+
+
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: 0;
+}
+body{
+    background-image: url("images/HD-wallpaper-solid-background.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Roboto Slab", serif;
+    
+}
+h5{
+    font-weight: 600;
+}
+nav{
+    backdrop-filter: blur(2px) !important;
+    box-shadow: 5px 5px 5px black;
+    z-index: 3;
+}
+form input{
+    border-radius: 12px;
+}
+label{
+    color: #fff;
+}
+.login-col{
+    box-shadow: 5px 5px 5px black;
+    backdrop-filter: blur(2px);
+    border-radius: 10px;
+}
+.login-col h2{
+    color: #fff;
+    margin-top: 5px;
+}
+.p-profile{
+    border-radius: 13px;
+    height: 100%;
+    padding-bottom: 15px;
+    background-color: black !important;
+    margin-bottom: 12px !important;
+}
+.p-profile img{
+    z-index: 9;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    background-color: #000000cf !important;
+    border: none;
+    border-radius: 13px;
+}
+.p-profile a{
+    z-index: 10;
+    margin-right: 12px;
+    transform: translate(13%, -50%);
+    border-radius: 25px;
+    width: 197px;
+    
+}
+.information{
+    border-radius: 13px;
+    padding-bottom: 1px;
+    margin-bottom: 13px !important;
+    padding-top: 10px;
+    background-color: black !important;
+}
+.post{
+    border-radius: 13px;
+    padding-top: 18px;
+    padding-bottom: 9px;
+}
+.posts{
+    border-left: 3px solid black;
+    padding-left:22px ;
+    margin-bottom: 25px !important;
+  margin-top: 30px !important;
+}
+
+
+
+@media only screen and (max-width:540px) {
+    
+
+    .p-profile a{
+        transform: translate(30%, -50%) !important;
+    }
+}
